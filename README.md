@@ -12,6 +12,8 @@ A collection of lecture notes, study guides, and implementations compiled during
 
 This repository serves as a structured reference for core data structures and algorithmic concepts covered in class. Each topic includes theoretical explanations, time and space complexity analyses, and visual or code examples where applicable.
 
+To create `index.html` out of the markdown transcribed file we used [Mathia](https://github.com/farnamjhn/Mathia/) which is a app to compile OCR transcribed Markdown into a single interactive HTML study guide.
+
 ## Topics Covered
 
 - **Foundations & Algorithm Analysis** — Introduction to data structures and algorithms, elementary and rigorous complexity analysis, asymptotic analysis, and recurrence relations
